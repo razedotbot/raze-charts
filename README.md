@@ -7,6 +7,14 @@ and a thin React adapter without locking product UI behind a proprietary shell.
 The priorities are deliberate: a clear API, predictable lifecycle, excellent
 defaults, honest compatibility, and escape hatches that remain typed.
 
+Raze Charts is built and used by [Raze](https://raze.bot), a developer API for
+crypto apps (multi-chain market data over REST and WebSocket, Solana and EVM
+swap router, token-launch API): it draws the charts of the open-source
+[Raze Trade UI](https://github.com/razedotbot/trade-ui). A datafeed for it can
+read candles and live trades from the
+[Raze market-data API](https://docs.raze.bot/api-reference/tokens/candles);
+the library itself works with any data source.
+
 > Raze Charts is not affiliated with TradingView. It is an independent,
 > clean-room implementation of a documented subset of the TradingView widget
 > and datafeed interfaces. TradingView is a trademark of TradingView, Inc.
